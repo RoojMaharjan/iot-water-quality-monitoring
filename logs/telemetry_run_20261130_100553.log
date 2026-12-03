@@ -1,0 +1,78 @@
+Starting Water Quality Edge Simulator | run 20261130_100553 | scenario=interactive | batch=50 | buffer cap=10000 rows
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[CONNECTED] WQ-Node-03 -> eu.thingsboard.cloud:8883 (TLS)
+[CONNECTED] WQ-Node-02 -> eu.thingsboard.cloud:8883 (TLS)
+[10:05:54] [INIT   ] WQ-Node-01 | pH 7.27 | Turb 3.3 NTU | TDS 152 ppm | T 22.2C | Flow 10.4 L/min | DB queue 1
+[10:05:54] [INIT   ] WQ-Node-02 | pH 7.09 | Turb 3.9 NTU | TDS 222 ppm | T 21.8C | Flow 10.1 L/min | DB queue 2
+[10:05:54] [INIT   ] WQ-Node-03 | pH 7.18 | Turb 3.4 NTU | TDS 167 ppm | T 21.9C | Flow 11.3 L/min | DB queue 3
+[STATE] WQ-Node-01: INIT -> ONLINE
+[STATE] WQ-Node-02: INIT -> ONLINE
+[STATE] WQ-Node-03: INIT -> ONLINE
+---------------------------------------------------------------------------------------------------------
+[10:05:59] [ONLINE ] WQ-Node-01 | pH 7.43 | Turb 6.2 NTU | TDS 169 ppm | T 22.2C | Flow 10.6 L/min | DB queue 1
+[10:05:59] [ONLINE ] WQ-Node-02 | pH 7.42 | Turb 4.8 NTU | TDS 182 ppm | T 22.0C | Flow 14.3 L/min | DB queue 2
+[10:05:59] [ONLINE ] WQ-Node-03 | pH 7.39 | Turb 7.0 NTU | TDS 202 ppm | T 22.4C | Flow 11.1 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+[10:06:05] [ONLINE ] WQ-Node-01 | pH 7.21 | Turb 5.6 NTU | TDS 196 ppm | T 22.0C | Flow 13.4 L/min | DB queue 1
+[10:06:05] [ONLINE ] WQ-Node-02 | pH 7.29 | Turb 5.0 NTU | TDS 142 ppm | T 22.1C | Flow 10.2 L/min | DB queue 2
+[10:06:05] [ONLINE ] WQ-Node-03 | pH 7.09 | Turb 4.7 NTU | TDS 143 ppm | T 22.1C | Flow 12.7 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+[10:06:11] [ONLINE ] WQ-Node-01 | pH 7.42 | Turb 7.1 NTU | TDS 214 ppm | T 22.2C | Flow 14.0 L/min | DB queue 1
+[10:06:11] [ONLINE ] WQ-Node-02 | pH 7.07 | Turb 6.2 NTU | TDS 207 ppm | T 22.2C | Flow 12.7 L/min | DB queue 2
+[10:06:11] [ONLINE ] WQ-Node-03 | pH 7.38 | Turb 4.1 NTU | TDS 222 ppm | T 22.0C | Flow 13.0 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+[10:06:16] [ONLINE ] WQ-Node-01 | pH 7.38 | Turb 5.3 NTU | TDS 198 ppm | T 22.3C | Flow 10.3 L/min | DB queue 1
+[10:06:16] [ONLINE ] WQ-Node-02 | pH 7.14 | Turb 4.2 NTU | TDS 157 ppm | T 22.1C | Flow 10.6 L/min | DB queue 2
+[10:06:16] [ONLINE ] WQ-Node-03 | pH 7.05 | Turb 3.3 NTU | TDS 200 ppm | T 21.9C | Flow 14.5 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+[10:06:22] [ONLINE ] WQ-Node-01 | pH 7.42 | Turb 5.4 NTU | TDS 206 ppm | T 22.1C | Flow 13.4 L/min | DB queue 1
+[10:06:22] [ONLINE ] WQ-Node-02 | pH 7.40 | Turb 3.1 NTU | TDS 221 ppm | T 22.2C | Flow 15.9 L/min | DB queue 2
+[10:06:22] [ONLINE ] WQ-Node-03 | pH 7.08 | Turb 4.1 NTU | TDS 146 ppm | T 22.0C | Flow 14.4 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+[10:06:28] [ONLINE ] WQ-Node-01 | pH 7.05 | Turb 4.0 NTU | TDS 195 ppm | T 22.0C | Flow 11.7 L/min | DB queue 1
+[10:06:28] [ONLINE ] WQ-Node-02 | pH 7.45 | Turb 6.0 NTU | TDS 186 ppm | T 22.2C | Flow 15.1 L/min | DB queue 2
+[10:06:28] [ONLINE ] WQ-Node-03 | pH 7.17 | Turb 4.7 NTU | TDS 158 ppm | T 22.0C | Flow 12.0 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+[10:06:33] [ONLINE ] WQ-Node-01 | pH 7.24 | Turb 4.9 NTU | TDS 176 ppm | T 22.1C | Flow 14.8 L/min | DB queue 1
+[10:06:33] [ONLINE ] WQ-Node-02 | pH 7.13 | Turb 3.8 NTU | TDS 223 ppm | T 22.1C | Flow 10.9 L/min | DB queue 2
+[10:06:33] [ONLINE ] WQ-Node-03 | pH 7.33 | Turb 6.2 NTU | TDS 212 ppm | T 22.0C | Flow 12.2 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+[10:06:39] [ONLINE ] WQ-Node-01 | pH 7.39 | Turb 5.9 NTU | TDS 206 ppm | T 22.2C | Flow 12.4 L/min | DB queue 1
+[10:06:39] [ONLINE ] WQ-Node-02 | pH 7.17 | Turb 6.1 NTU | TDS 187 ppm | T 22.1C | Flow 14.0 L/min | DB queue 2
+[10:06:39] [ONLINE ] WQ-Node-03 | pH 7.44 | Turb 6.7 NTU | TDS 138 ppm | T 21.9C | Flow 10.2 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+[10:06:44] [ONLINE ] WQ-Node-01 | pH 7.44 | Turb 4.1 NTU | TDS 180 ppm | T 22.0C | Flow 13.4 L/min | DB queue 1
+[10:06:44] [ONLINE ] WQ-Node-02 | pH 7.39 | Turb 3.7 NTU | TDS 207 ppm | T 22.1C | Flow 13.1 L/min | DB queue 2
+[10:06:44] [ONLINE ] WQ-Node-03 | pH 7.16 | Turb 3.0 NTU | TDS 202 ppm | T 22.1C | Flow 11.4 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+[10:06:50] [ONLINE ] WQ-Node-01 | pH 7.06 | Turb 6.7 NTU | TDS 202 ppm | T 22.2C | Flow 16.0 L/min | DB queue 1
+[10:06:50] [ONLINE ] WQ-Node-02 | pH 7.41 | Turb 7.3 NTU | TDS 205 ppm | T 22.2C | Flow 10.3 L/min | DB queue 2
+[10:06:50] [ONLINE ] WQ-Node-03 | pH 7.00 | Turb 4.7 NTU | TDS 193 ppm | T 22.2C | Flow 11.6 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+[10:06:56] [ONLINE ] WQ-Node-01 | pH 7.34 | Turb 6.1 NTU | TDS 150 ppm | T 21.9C | Flow 11.5 L/min | DB queue 1
+[10:06:56] [ONLINE ] WQ-Node-02 | pH 7.26 | Turb 5.0 NTU | TDS 197 ppm | T 22.1C | Flow 13.2 L/min | DB queue 2
+[10:06:56] [ONLINE ] WQ-Node-03 | pH 7.41 | Turb 7.2 NTU | TDS 216 ppm | T 22.0C | Flow 10.4 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+[10:07:01] [ONLINE ] WQ-Node-01 | pH 7.02 | Turb 4.6 NTU | TDS 190 ppm | T 21.9C | Flow 10.1 L/min | DB queue 1
+[10:07:01] [ONLINE ] WQ-Node-02 | pH 7.36 | Turb 5.7 NTU | TDS 208 ppm | T 22.1C | Flow 15.5 L/min | DB queue 2
+[10:07:01] [ONLINE ] WQ-Node-03 | pH 7.37 | Turb 5.6 NTU | TDS 148 ppm | T 22.0C | Flow 13.0 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+[10:07:07] [ONLINE ] WQ-Node-01 | pH 7.31 | Turb 5.3 NTU | TDS 198 ppm | T 22.2C | Flow 14.3 L/min | DB queue 1
+[10:07:07] [ONLINE ] WQ-Node-02 | pH 7.43 | Turb 2.6 NTU | TDS 208 ppm | T 22.1C | Flow 12.1 L/min | DB queue 2
+[10:07:07] [ONLINE ] WQ-Node-03 | pH 7.01 | Turb 7.3 NTU | TDS 153 ppm | T 22.1C | Flow 13.8 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+[10:07:12] [ONLINE ] WQ-Node-01 | pH 7.18 | Turb 5.3 NTU | TDS 145 ppm | T 21.9C | Flow 11.4 L/min | DB queue 1
+[10:07:12] [ONLINE ] WQ-Node-02 | pH 7.10 | Turb 5.5 NTU | TDS 175 ppm | T 22.4C | Flow 15.4 L/min | DB queue 2
+[10:07:12] [ONLINE ] WQ-Node-03 | pH 7.23 | Turb 4.5 NTU | TDS 146 ppm | T 22.0C | Flow 12.6 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+[10:07:18] [ONLINE ] WQ-Node-01 | pH 7.16 | Turb 4.8 NTU | TDS 156 ppm | T 22.0C | Flow 14.4 L/min | DB queue 1
+[10:07:18] [ONLINE ] WQ-Node-02 | pH 7.41 | Turb 3.4 NTU | TDS 206 ppm | T 22.3C | Flow 14.5 L/min | DB queue 2
+[10:07:18] [ONLINE ] WQ-Node-03 | pH 7.44 | Turb 6.9 NTU | TDS 195 ppm | T 22.0C | Flow 14.5 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+[10:07:24] [ONLINE ] WQ-Node-01 | pH 7.31 | Turb 4.6 NTU | TDS 218 ppm | T 22.2C | Flow 14.8 L/min | DB queue 1
+[10:07:24] [ONLINE ] WQ-Node-02 | pH 7.19 | Turb 5.2 NTU | TDS 178 ppm | T 22.1C | Flow 13.0 L/min | DB queue 2
+[10:07:24] [ONLINE ] WQ-Node-03 | pH 7.11 | Turb 6.2 NTU | TDS 154 ppm | T 21.9C | Flow 13.0 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+
+[SHUTDOWN] Ctrl-C received
+[SUMMARY] {"run_id": "20261130_100553", "batch_size": 50, "buffer_max_rows": 10000, "generated_total": 51, "generated_per_node": {"WQ-Node-01": 17, "WQ-Node-02": 17, "WQ-Node-03": 17}, "live_acked": 51, "replayed": 0, "evicted_synced": 0, "evicted_unsynced": 0, "unsynced_remaining": 0}

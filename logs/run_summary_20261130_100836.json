@@ -1,0 +1,17 @@
+{
+  "run_id": "20261130_100836",
+  "batch_size": 50,
+  "buffer_max_rows": 10000,
+  "generated_total": 39,
+  "generated_per_node": {
+    "WQ-Node-01": 13,
+    "WQ-Node-02": 13,
+    "WQ-Node-03": 13
+  },
+  "live_acked": 39,
+  "replayed": 0,
+  "evicted_synced": 0,
+  "evicted_unsynced": 0,
+  "unsynced_remaining": 0,
+  "outages": []
+}

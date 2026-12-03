@@ -1,0 +1,248 @@
+Starting Water Quality Edge Simulator | run 20261127_113446 | scenario=interactive | batch=50 | buffer cap=10000 rows
+[CONNECTED] WQ-Node-03 -> eu.thingsboard.cloud:8883 (TLS)
+[CONNECTED] WQ-Node-02 -> eu.thingsboard.cloud:8883 (TLS)
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[11:34:47] [INIT   ] WQ-Node-01 | pH 7.36 | Turb 6.7 NTU | TDS 206 ppm | T 23.1C | Flow 15.8 L/min | DB queue 1
+[11:34:47] [INIT   ] WQ-Node-02 | pH 7.16 | Turb 4.5 NTU | TDS 155 ppm | T 23.1C | Flow 14.3 L/min | DB queue 2
+[11:34:47] [INIT   ] WQ-Node-03 | pH 7.08 | Turb 5.3 NTU | TDS 203 ppm | T 23.1C | Flow 15.8 L/min | DB queue 3
+[STATE] WQ-Node-01: INIT -> ONLINE
+[STATE] WQ-Node-02: INIT -> ONLINE
+[STATE] WQ-Node-03: INIT -> ONLINE
+---------------------------------------------------------------------------------------------------------
+[11:34:52] [ONLINE ] WQ-Node-01 | pH 7.13 | Turb 2.5 NTU | TDS 214 ppm | T 23.4C | Flow 13.8 L/min | DB queue 1
+[11:34:52] [ONLINE ] WQ-Node-02 | pH 7.26 | Turb 5.9 NTU | TDS 218 ppm | T 23.2C | Flow 15.0 L/min | DB queue 2
+[11:34:52] [ONLINE ] WQ-Node-03 | pH 7.02 | Turb 5.2 NTU | TDS 209 ppm | T 23.2C | Flow 15.4 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+[11:34:58] [ONLINE ] WQ-Node-01 | pH 7.20 | Turb 6.9 NTU | TDS 168 ppm | T 23.1C | Flow 10.5 L/min | DB queue 1
+[11:34:58] [ONLINE ] WQ-Node-02 | pH 7.26 | Turb 6.8 NTU | TDS 202 ppm | T 23.4C | Flow 10.2 L/min | DB queue 2
+[11:34:58] [ONLINE ] WQ-Node-03 | pH 7.32 | Turb 4.3 NTU | TDS 173 ppm | T 23.3C | Flow 15.4 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+[11:35:03] [ONLINE ] WQ-Node-01 | pH 7.15 | Turb 5.1 NTU | TDS 170 ppm | T 23.1C | Flow 10.0 L/min | DB queue 1
+[11:35:04] [ONLINE ] WQ-Node-02 | pH 7.13 | Turb 7.0 NTU | TDS 166 ppm | T 23.5C | Flow 14.4 L/min | DB queue 2
+[11:35:04] [ONLINE ] WQ-Node-03 | pH 7.38 | Turb 3.3 NTU | TDS 147 ppm | T 23.2C | Flow 13.4 L/min | DB queue 3
+---------------------------------------------------------------------------------------------------------
+[11:35:09] [ONLINE ] WQ-Node-01 | pH 7.33 | Turb 4.0 NTU | TDS 171 ppm | T 23.2C | Flow 10.5 L/min | DB queue 1
+[11:35:09] [ONLINE ] WQ-Node-02 | pH 7.14 | Turb 3.6 NTU | TDS 154 ppm | T 23.2C | Flow 15.1 L/min | DB queue 2
+[11:35:09] [ONLINE ] WQ-Node-03 | pH 7.17 | Turb 3.8 NTU | TDS 158 ppm | T 23.2C | Flow 12.0 L/min | DB queue 3
+[REPLAY PAUSED] WQ-Node-01: publish failed, 1 rows stay in SQLite
+[REPLAY PAUSED] WQ-Node-02: publish failed, 1 rows stay in SQLite
+[REPLAY PAUSED] WQ-Node-03: publish failed, 1 rows stay in SQLite
+---------------------------------------------------------------------------------------------------------
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[11:35:30] [ONLINE ] WQ-Node-01 | pH 7.42 | Turb 5.5 NTU | TDS 147 ppm | T 23.1C | Flow 15.3 L/min | DB queue 4
+[11:35:30] [ONLINE ] WQ-Node-02 | pH 7.10 | Turb 5.6 NTU | TDS 214 ppm | T 23.1C | Flow 14.9 L/min | DB queue 5
+[11:35:30] [ONLINE ] WQ-Node-03 | pH 7.38 | Turb 3.2 NTU | TDS 151 ppm | T 23.2C | Flow 10.9 L/min | DB queue 6
+[STATE] WQ-Node-01: ONLINE -> OFFLINE (buffered 2 rows)
+[REPLAY START] WQ-Node-02: 2 buffered rows, batch size 50
+[REPLAY PAUSED] WQ-Node-02: publish failed, 2 rows stay in SQLite
+[REPLAY START] WQ-Node-03: 2 buffered rows, batch size 50
+[DISCONNECTED] WQ-Node-02 (reason=Unspecified error) - readings keep buffering to SQLite
+[DISCONNECTED] WQ-Node-03 (reason=Unspecified error) - readings keep buffering to SQLite
+[REPLAY PAUSED] WQ-Node-03: publish failed, 2 rows stay in SQLite
+---------------------------------------------------------------------------------------------------------
+[11:35:45] [OFFLINE] WQ-Node-01 | pH 7.37 | Turb 3.6 NTU | TDS 172 ppm | T 23.2C | Flow 10.6 L/min | DB queue 7
+[11:35:45] [ONLINE ] WQ-Node-02 | pH 7.27 | Turb 5.9 NTU | TDS 194 ppm | T 23.2C | Flow 10.2 L/min | DB queue 8
+[11:35:45] [ONLINE ] WQ-Node-03 | pH 7.07 | Turb 7.3 NTU | TDS 192 ppm | T 23.2C | Flow 11.1 L/min | DB queue 9
+[STATE] WQ-Node-02: ONLINE -> OFFLINE (buffered 3 rows)
+[STATE] WQ-Node-03: ONLINE -> OFFLINE (buffered 3 rows)
+---------------------------------------------------------------------------------------------------------
+[11:35:50] [OFFLINE] WQ-Node-01 | pH 7.02 | Turb 4.9 NTU | TDS 192 ppm | T 23.3C | Flow 11.0 L/min | DB queue 10
+[11:35:50] [OFFLINE] WQ-Node-02 | pH 7.03 | Turb 3.1 NTU | TDS 186 ppm | T 23.2C | Flow 15.2 L/min | DB queue 11
+[11:35:50] [OFFLINE] WQ-Node-03 | pH 7.03 | Turb 4.2 NTU | TDS 189 ppm | T 23.4C | Flow 12.1 L/min | DB queue 12
+---------------------------------------------------------------------------------------------------------
+[11:35:55] [OFFLINE] WQ-Node-01 | pH 7.13 | Turb 2.5 NTU | TDS 205 ppm | T 23.1C | Flow 15.3 L/min | DB queue 13
+[11:35:55] [OFFLINE] WQ-Node-02 | pH 7.26 | Turb 4.6 NTU | TDS 204 ppm | T 23.2C | Flow 11.4 L/min | DB queue 14
+[11:35:55] [OFFLINE] WQ-Node-03 | pH 7.44 | Turb 5.4 NTU | TDS 161 ppm | T 23.4C | Flow 11.0 L/min | DB queue 15
+---------------------------------------------------------------------------------------------------------
+[11:36:00] [OFFLINE] WQ-Node-01 | pH 7.43 | Turb 3.9 NTU | TDS 212 ppm | T 23.3C | Flow 12.1 L/min | DB queue 16
+[11:36:00] [OFFLINE] WQ-Node-02 | pH 7.42 | Turb 3.2 NTU | TDS 152 ppm | T 23.3C | Flow 14.6 L/min | DB queue 17
+[11:36:00] [OFFLINE] WQ-Node-03 | pH 7.15 | Turb 5.1 NTU | TDS 153 ppm | T 23.3C | Flow 11.1 L/min | DB queue 18
+---------------------------------------------------------------------------------------------------------
+[11:36:05] [OFFLINE] WQ-Node-01 | pH 7.36 | Turb 6.7 NTU | TDS 166 ppm | T 23.4C | Flow 11.6 L/min | DB queue 19
+[11:36:05] [OFFLINE] WQ-Node-02 | pH 7.07 | Turb 6.9 NTU | TDS 199 ppm | T 23.2C | Flow 13.5 L/min | DB queue 20
+[11:36:05] [OFFLINE] WQ-Node-03 | pH 7.36 | Turb 3.0 NTU | TDS 176 ppm | T 23.1C | Flow 15.8 L/min | DB queue 21
+---------------------------------------------------------------------------------------------------------
+[CONNECTED] WQ-Node-02 -> eu.thingsboard.cloud:8883 (TLS)
+[CONNECTED] WQ-Node-03 -> eu.thingsboard.cloud:8883 (TLS)
+[11:36:10] [OFFLINE] WQ-Node-01 | pH 7.14 | Turb 3.0 NTU | TDS 150 ppm | T 23.0C | Flow 11.0 L/min | DB queue 22
+[11:36:10] [OFFLINE] WQ-Node-02 | pH 7.15 | Turb 7.0 NTU | TDS 147 ppm | T 23.3C | Flow 12.2 L/min | DB queue 23
+[11:36:10] [OFFLINE] WQ-Node-03 | pH 7.05 | Turb 3.8 NTU | TDS 205 ppm | T 23.1C | Flow 14.4 L/min | DB queue 24
+[STATE] WQ-Node-02: OFFLINE -> ONLINE
+[REPLAY START] WQ-Node-02: 8 buffered rows, batch size 50
+[REPLAYED] WQ-Node-02 batch 1: 8 rows (ts 1795758609619..1795758670503) | 8/8 | remaining 0
+[REPLAY DONE] WQ-Node-02: 8 rows in 1 batches, 0.19s (41.0 rows/s)
+[STATE] WQ-Node-03: OFFLINE -> ONLINE
+[REPLAY START] WQ-Node-03: 8 buffered rows, batch size 50
+[REPLAYED] WQ-Node-03 batch 1: 8 rows (ts 1795758609620..1795758670503) | 8/8 | remaining 0
+[REPLAY DONE] WQ-Node-03: 8 rows in 1 batches, 0.18s (45.4 rows/s)
+---------------------------------------------------------------------------------------------------------
+[11:36:15] [OFFLINE] WQ-Node-01 | pH 7.01 | Turb 2.7 NTU | TDS 192 ppm | T 23.4C | Flow 15.2 L/min | DB queue 9
+[11:36:15] [ONLINE ] WQ-Node-02 | pH 7.29 | Turb 4.5 NTU | TDS 169 ppm | T 23.3C | Flow 15.8 L/min | DB queue 10
+[11:36:15] [ONLINE ] WQ-Node-03 | pH 7.01 | Turb 3.8 NTU | TDS 205 ppm | T 23.2C | Flow 12.6 L/min | DB queue 11
+---------------------------------------------------------------------------------------------------------
+[11:36:21] [OFFLINE] WQ-Node-01 | pH 7.17 | Turb 3.0 NTU | TDS 150 ppm | T 23.1C | Flow 12.9 L/min | DB queue 10
+[11:36:21] [ONLINE ] WQ-Node-02 | pH 7.41 | Turb 2.7 NTU | TDS 162 ppm | T 23.1C | Flow 12.4 L/min | DB queue 11
+[11:36:21] [ONLINE ] WQ-Node-03 | pH 7.07 | Turb 4.4 NTU | TDS 174 ppm | T 23.2C | Flow 10.1 L/min | DB queue 12
+---------------------------------------------------------------------------------------------------------
+[11:36:26] [OFFLINE] WQ-Node-01 | pH 7.29 | Turb 3.3 NTU | TDS 197 ppm | T 23.2C | Flow 13.9 L/min | DB queue 11
+[11:36:26] [ONLINE ] WQ-Node-02 | pH 7.10 | Turb 2.8 NTU | TDS 208 ppm | T 23.3C | Flow 14.3 L/min | DB queue 12
+[11:36:26] [ONLINE ] WQ-Node-03 | pH 7.13 | Turb 3.6 NTU | TDS 138 ppm | T 23.3C | Flow 15.7 L/min | DB queue 13
+---------------------------------------------------------------------------------------------------------
+[11:36:31] [OFFLINE] WQ-Node-01 | pH 7.25 | Turb 6.7 NTU | TDS 169 ppm | T 23.2C | Flow 14.5 L/min | DB queue 12
+[11:36:31] [ONLINE ] WQ-Node-02 | pH 7.17 | Turb 7.5 NTU | TDS 170 ppm | T 23.2C | Flow 10.9 L/min | DB queue 13
+[11:36:31] [ONLINE ] WQ-Node-03 | pH 7.39 | Turb 2.8 NTU | TDS 190 ppm | T 23.4C | Flow 13.7 L/min | DB queue 14
+---------------------------------------------------------------------------------------------------------
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[11:36:37] [OFFLINE] WQ-Node-01 | pH 7.16 | Turb 2.8 NTU | TDS 217 ppm | T 23.4C | Flow 11.2 L/min | DB queue 13
+[11:36:37] [ONLINE ] WQ-Node-02 | pH 7.34 | Turb 3.4 NTU | TDS 220 ppm | T 23.1C | Flow 10.4 L/min | DB queue 14
+[11:36:37] [ONLINE ] WQ-Node-03 | pH 7.04 | Turb 6.7 NTU | TDS 210 ppm | T 23.2C | Flow 12.1 L/min | DB queue 15
+[STATE] WQ-Node-01: OFFLINE -> ONLINE
+[REPLAY START] WQ-Node-01: 13 buffered rows, batch size 50
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[REPLAY PAUSED] WQ-Node-01: publish failed, 13 rows stay in SQLite
+---------------------------------------------------------------------------------------------------------
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[11:36:47] [ONLINE ] WQ-Node-01 | pH 7.40 | Turb 3.5 NTU | TDS 187 ppm | T 23.2C | Flow 15.0 L/min | DB queue 14
+[11:36:47] [ONLINE ] WQ-Node-02 | pH 7.08 | Turb 4.1 NTU | TDS 166 ppm | T 23.3C | Flow 10.8 L/min | DB queue 15
+[11:36:47] [ONLINE ] WQ-Node-03 | pH 7.30 | Turb 3.7 NTU | TDS 138 ppm | T 23.1C | Flow 14.6 L/min | DB queue 16
+[STATE] WQ-Node-01: ONLINE -> OFFLINE (buffered 14 rows)
+---------------------------------------------------------------------------------------------------------
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[11:36:53] [OFFLINE] WQ-Node-01 | pH 7.05 | Turb 5.4 NTU | TDS 158 ppm | T 23.1C | Flow 12.9 L/min | DB queue 15
+[11:36:53] [ONLINE ] WQ-Node-02 | pH 7.15 | Turb 3.8 NTU | TDS 186 ppm | T 23.3C | Flow 13.0 L/min | DB queue 16
+[11:36:53] [ONLINE ] WQ-Node-03 | pH 7.03 | Turb 6.1 NTU | TDS 157 ppm | T 23.4C | Flow 15.5 L/min | DB queue 17
+---------------------------------------------------------------------------------------------------------
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[11:36:58] [OFFLINE] WQ-Node-01 | pH 7.25 | Turb 7.4 NTU | TDS 183 ppm | T 23.3C | Flow 14.9 L/min | DB queue 16
+[11:36:58] [ONLINE ] WQ-Node-02 | pH 7.21 | Turb 7.3 NTU | TDS 195 ppm | T 23.1C | Flow 15.1 L/min | DB queue 17
+[11:36:58] [ONLINE ] WQ-Node-03 | pH 7.25 | Turb 3.2 NTU | TDS 175 ppm | T 23.2C | Flow 14.3 L/min | DB queue 18
+---------------------------------------------------------------------------------------------------------
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[11:37:03] [OFFLINE] WQ-Node-01 | pH 7.19 | Turb 3.7 NTU | TDS 191 ppm | T 23.2C | Flow 12.9 L/min | DB queue 17
+[11:37:03] [ONLINE ] WQ-Node-02 | pH 7.08 | Turb 2.8 NTU | TDS 196 ppm | T 23.1C | Flow 14.0 L/min | DB queue 18
+[11:37:03] [ONLINE ] WQ-Node-03 | pH 7.27 | Turb 3.2 NTU | TDS 153 ppm | T 23.1C | Flow 11.2 L/min | DB queue 19
+---------------------------------------------------------------------------------------------------------
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[11:37:09] [OFFLINE] WQ-Node-01 | pH 7.24 | Turb 5.3 NTU | TDS 188 ppm | T 23.2C | Flow 13.6 L/min | DB queue 18
+[11:37:09] [ONLINE ] WQ-Node-02 | pH 7.40 | Turb 4.6 NTU | TDS 193 ppm | T 23.4C | Flow 13.3 L/min | DB queue 19
+[11:37:09] [ONLINE ] WQ-Node-03 | pH 7.23 | Turb 7.1 NTU | TDS 198 ppm | T 23.4C | Flow 15.2 L/min | DB queue 20
+---------------------------------------------------------------------------------------------------------
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[11:37:14] [OFFLINE] WQ-Node-01 | pH 7.19 | Turb 5.7 NTU | TDS 138 ppm | T 23.2C | Flow 12.4 L/min | DB queue 19
+[11:37:14] [ONLINE ] WQ-Node-02 | pH 7.42 | Turb 5.9 NTU | TDS 187 ppm | T 23.3C | Flow 14.4 L/min | DB queue 20
+[11:37:14] [ONLINE ] WQ-Node-03 | pH 7.43 | Turb 6.0 NTU | TDS 176 ppm | T 23.2C | Flow 13.0 L/min | DB queue 21
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+---------------------------------------------------------------------------------------------------------
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[11:37:20] [OFFLINE] WQ-Node-01 | pH 7.07 | Turb 2.7 NTU | TDS 142 ppm | T 23.1C | Flow 14.3 L/min | DB queue 20
+[11:37:20] [ONLINE ] WQ-Node-02 | pH 7.15 | Turb 6.8 NTU | TDS 137 ppm | T 23.3C | Flow 13.2 L/min | DB queue 21
+[11:37:20] [ONLINE ] WQ-Node-03 | pH 7.03 | Turb 3.2 NTU | TDS 168 ppm | T 23.2C | Flow 15.1 L/min | DB queue 22
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+---------------------------------------------------------------------------------------------------------
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[11:37:25] [OFFLINE] WQ-Node-01 | pH 7.22 | Turb 7.4 NTU | TDS 141 ppm | T 23.2C | Flow 13.8 L/min | DB queue 21
+[11:37:25] [ONLINE ] WQ-Node-02 | pH 7.29 | Turb 5.5 NTU | TDS 174 ppm | T 23.1C | Flow 15.3 L/min | DB queue 22
+[11:37:25] [ONLINE ] WQ-Node-03 | pH 7.32 | Turb 3.0 NTU | TDS 183 ppm | T 23.4C | Flow 15.8 L/min | DB queue 23
+---------------------------------------------------------------------------------------------------------
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[11:37:30] [OFFLINE] WQ-Node-01 | pH 7.41 | Turb 4.4 NTU | TDS 188 ppm | T 23.3C | Flow 12.4 L/min | DB queue 22
+[11:37:30] [ONLINE ] WQ-Node-02 | pH 7.41 | Turb 4.4 NTU | TDS 176 ppm | T 23.2C | Flow 14.3 L/min | DB queue 23
+[11:37:30] [ONLINE ] WQ-Node-03 | pH 7.14 | Turb 7.2 NTU | TDS 137 ppm | T 23.3C | Flow 15.3 L/min | DB queue 24
+---------------------------------------------------------------------------------------------------------
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[11:37:36] [OFFLINE] WQ-Node-01 | pH 7.35 | Turb 7.0 NTU | TDS 210 ppm | T 23.3C | Flow 15.0 L/min | DB queue 23
+[11:37:36] [ONLINE ] WQ-Node-02 | pH 7.16 | Turb 5.7 NTU | TDS 158 ppm | T 23.2C | Flow 13.4 L/min | DB queue 24
+[11:37:36] [ONLINE ] WQ-Node-03 | pH 7.14 | Turb 7.3 NTU | TDS 199 ppm | T 23.2C | Flow 15.2 L/min | DB queue 25
+---------------------------------------------------------------------------------------------------------
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[11:37:41] [OFFLINE] WQ-Node-01 | pH 7.06 | Turb 2.8 NTU | TDS 138 ppm | T 23.3C | Flow 14.5 L/min | DB queue 24
+[11:37:41] [ONLINE ] WQ-Node-02 | pH 7.07 | Turb 3.5 NTU | TDS 180 ppm | T 23.3C | Flow 13.4 L/min | DB queue 25
+[11:37:41] [ONLINE ] WQ-Node-03 | pH 7.05 | Turb 5.5 NTU | TDS 141 ppm | T 23.2C | Flow 13.8 L/min | DB queue 26
+---------------------------------------------------------------------------------------------------------
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[11:37:46] [OFFLINE] WQ-Node-01 | pH 7.06 | Turb 6.7 NTU | TDS 208 ppm | T 23.3C | Flow 16.0 L/min | DB queue 25
+[11:37:46] [ONLINE ] WQ-Node-02 | pH 7.42 | Turb 2.6 NTU | TDS 220 ppm | T 23.3C | Flow 10.1 L/min | DB queue 26
+[11:37:46] [ONLINE ] WQ-Node-03 | pH 7.07 | Turb 6.2 NTU | TDS 143 ppm | T 23.3C | Flow 15.0 L/min | DB queue 27
+[STATE] WQ-Node-01: OFFLINE -> ONLINE
+[REPLAY START] WQ-Node-01: 25 buffered rows, batch size 50
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[REPLAY PAUSED] WQ-Node-01: publish failed, 25 rows stay in SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+---------------------------------------------------------------------------------------------------------
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[11:37:57] [ONLINE ] WQ-Node-01 | pH 7.17 | Turb 6.8 NTU | TDS 171 ppm | T 23.3C | Flow 10.9 L/min | DB queue 26
+[11:37:57] [ONLINE ] WQ-Node-02 | pH 7.44 | Turb 7.3 NTU | TDS 201 ppm | T 23.2C | Flow 14.2 L/min | DB queue 27
+[11:37:57] [ONLINE ] WQ-Node-03 | pH 7.38 | Turb 5.2 NTU | TDS 137 ppm | T 23.3C | Flow 12.9 L/min | DB queue 28
+[STATE] WQ-Node-01: ONLINE -> OFFLINE (buffered 26 rows)
+---------------------------------------------------------------------------------------------------------
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
+[CONNECTED] WQ-Node-01 -> eu.thingsboard.cloud:8883 (TLS)
+[DISCONNECTED] WQ-Node-01 (reason=Unspecified error) - readings keep buffering to SQLite
